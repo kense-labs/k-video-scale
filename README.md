@@ -1,6 +1,6 @@
 # k-video-scale
 
-K1593 · 视频缩放 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1593 · 视频缩放 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 视频帧缩放与色度对齐校验器，YUV420 模式下强制输出偶宽高，计算缩放后像素与 YUV 平面总字节。
 
@@ -11,7 +11,7 @@ K1593 · 视频缩放 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import video_scale;`：
 
 ```sh
-k add kense-labs/k-video-scale --version "^0.1.0"
+k add kense-labs/k-video-scale --version "^0.1.1"
 k lock
 k audit
 ```
