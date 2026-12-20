@@ -1,6 +1,6 @@
 package {
     name = "video_scale"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1593 K 视频缩放 (图形与媒体 / 视频与字幕)"
