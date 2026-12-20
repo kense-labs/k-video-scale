@@ -1,4 +1,4 @@
-namespace core;
+namespace video_scale_core;
 
 import std;
 

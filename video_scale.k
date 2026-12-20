@@ -1,7 +1,7 @@
 namespace video_scale;
 
 import std;
-import .internal.core;
+import .internal.video_scale_core;
 
 struct ScaleSpec {
     src_w:  i64  = 1280,
@@ -31,5 +31,5 @@ fn scale_frame(req: ScaleSpec&) -> ScaleResult {
     if req.yuv420 && ((req.dst_w % 2) != 0 || (req.dst_h % 2) != 0) {
         return ScaleResult { ok: false, rc: 2, .. };
     }
-    return ScaleResult { ok: true, rc: 0, out_bytes: core::frame_bytes(req.dst_w, req.dst_h, req.yuv420) };
+    return ScaleResult { ok: true, rc: 0, out_bytes: video_scale_core::frame_bytes(req.dst_w, req.dst_h, req.yuv420) };
 }
