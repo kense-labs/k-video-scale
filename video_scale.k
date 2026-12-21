@@ -17,14 +17,14 @@ struct ScaleResult {
     out_bytes: i64  = 0,
 }
 
-fn scale_diagnostic(rc: i64) -> const u8[:] {
+inline fn scale_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_frame_dimensions"; }
     if rc == 2 { return "yuv420_requires_even_dimensions"; }
     return "unknown_error";
 }
 
-fn scale_frame(req: ScaleSpec&) -> ScaleResult {
+inline fn scale_frame(req: ScaleSpec&) -> ScaleResult {
     if req.src_w <= 0 || req.src_h <= 0 || req.dst_w <= 0 || req.dst_h <= 0 {
         return ScaleResult { ok: false, rc: 1, .. };
     }
